@@ -1,11 +1,13 @@
 <p align="left">
   <img src="icon128.png" alt="Project logo" width="64" height="64" align="left" />
 </p>
+
 <br>
 
-## Sticky
+# Sticky
 
-# The extension only supports Chromium browsers.
+## The extension only supports Chromium browsers.
+
 
 To install this extension:
 1. Click "Code" and then "Download ZIP"
