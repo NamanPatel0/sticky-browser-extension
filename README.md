@@ -1,7 +1,7 @@
-<div align="center">
-  <img src="icon128.png" alt="Sticky logo" width="128" />
-  <h1>Sticky</h1>
-</div>
+<img src="icon128.png" alt="Sticky logo" width="70" />
+
+# Sticky
+
 
 ### The extension only supports Chromium browsers.
 To install:
