@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="icon128.png" alt="Project logo" width="64" height="64" align="left" />
+</p>
+
 The extension only supports Chromium browsers.
 
 To install this extension:
